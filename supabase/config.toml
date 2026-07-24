@@ -1,0 +1,7 @@
+project_id = "guoenajpybzgvnqcjyux"
+
+[functions.generate-design]
+verify_jwt = false
+
+[functions.generate-shopping]
+verify_jwt = false

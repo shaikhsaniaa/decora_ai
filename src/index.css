@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Decora Design System — Sage Green */
+
+@layer base {
+  :root {
+    /* Background: #F7F6F2 */
+    --background: 45 20% 96%;
+    --foreground: 0 0% 18%;
+
+    /* Card surfaces — slightly warmer white */
+    --card: 45 25% 98%;
+    --card-foreground: 0 0% 18%;
+
+    --popover: 45 25% 98%;
+    --popover-foreground: 0 0% 18%;
+
+    /* Primary: #7A8F6B */
+    --primary: 100 14% 49%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary — light sage tint */
+    --secondary: 100 12% 92%;
+    --secondary-foreground: 0 0% 22%;
+
+    --muted: 45 15% 92%;
+    --muted-foreground: 0 0% 40%;
+
+    /* Accent: #A8B79B */
+    --accent: 100 14% 66%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 45 12% 88%;
+    --input: 45 12% 88%;
+    --ring: 100 14% 49%;
+
+    --radius: 1rem;
+
+    /* Custom Decora tokens */
+    --sage: 100 14% 49%;
+    --sage-light: 100 14% 66%;
+    --sage-dark: 100 16% 38%;
+    --sand: 45 20% 92%;
+    --sand-dark: 35 15% 78%;
+    --cream: 45 25% 98%;
+    --warm-gray: 0 0% 40%;
+
+    /* Mood colors */
+    --mood-cozy: 25 60% 50%;
+    --mood-fresh: 140 40% 50%;
+    --mood-bold: 350 70% 45%;
+    --mood-calm: 200 50% 55%;
+
+    --sidebar-background: 45 20% 96%;
+    --sidebar-foreground: 0 0% 22%;
+    --sidebar-primary: 100 14% 49%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 100 12% 92%;
+    --sidebar-accent-foreground: 0 0% 22%;
+    --sidebar-border: 45 12% 88%;
+    --sidebar-ring: 100 14% 49%;
+  }
+
+  .dark {
+    --background: 100 8% 8%;
+    --foreground: 45 20% 94%;
+
+    --card: 100 8% 12%;
+    --card-foreground: 45 20% 94%;
+
+    --popover: 100 8% 12%;
+    --popover-foreground: 45 20% 94%;
+
+    --primary: 100 18% 55%;
+    --primary-foreground: 100 8% 8%;
+
+    --secondary: 100 8% 18%;
+    --secondary-foreground: 45 20% 94%;
+
+    --muted: 100 8% 18%;
+    --muted-foreground: 45 12% 60%;
+
+    --accent: 100 14% 42%;
+    --accent-foreground: 45 20% 94%;
+
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 100 8% 22%;
+    --input: 100 8% 22%;
+    --ring: 100 18% 55%;
+
+    --sidebar-background: 100 8% 8%;
+    --sidebar-foreground: 45 20% 94%;
+    --sidebar-primary: 100 18% 55%;
+    --sidebar-primary-foreground: 100 8% 8%;
+    --sidebar-accent: 100 8% 18%;
+    --sidebar-accent-foreground: 45 20% 94%;
+    --sidebar-border: 100 8% 22%;
+    --sidebar-ring: 100 18% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
